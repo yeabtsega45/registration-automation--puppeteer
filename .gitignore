@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Browser sessions (may contain sensitive data)
+sessions/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
